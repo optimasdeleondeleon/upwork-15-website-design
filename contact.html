@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Apex Strategy Group — schedule a consultation with our partners. Offices in New York, Chicago, San Francisco, and London. Response within 24 business hours." />
+  <title>Contact | Apex Strategy Group</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          Apex Strategy
+          <span class="nav__logo-sub">Management Consulting</span>
+        </a>
+        <div class="nav__links">
+          <a href="services.html" class="nav__link">Services</a>
+          <a href="case-studies.html" class="nav__link">Case Studies</a>
+          <a href="about.html" class="nav__link">About</a>
+          <a href="contact.html" class="nav__link active">Contact</a>
+          <a href="contact.html" class="btn btn-primary nav__cta">Let's Talk</a>
+        </div>
+        <button class="nav__hamburger" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav__drawer">
+    <a href="services.html" class="nav__drawer-link">Services</a>
+    <a href="case-studies.html" class="nav__drawer-link">Case Studies</a>
+    <a href="about.html" class="nav__drawer-link">About</a>
+    <a href="contact.html" class="nav__drawer-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary nav__drawer-cta">Let's Talk</a>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       PAGE HERO
+  ══════════════════════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span style="color:rgba(255,255,255,0.6);">Contact</span>
+      </div>
+      <div class="page-hero__inner">
+        <span class="section-label page-hero__label">Start the Conversation</span>
+        <h1 class="page-hero__title">Contact Us</h1>
+        <p class="page-hero__sub">
+          Tell us about your challenge. A senior member of our team will review your inquiry
+          personally and respond within one business day.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT CONTENT
+  ══════════════════════════════════════════════════════ -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-section__inner">
+
+        <!-- ── Left: Contact Form ── -->
+        <div class="reveal">
+          <span class="section-label">Send an Inquiry</span>
+          <h2 style="font-size:clamp(1.5rem, 2.5vw, 2rem); margin-bottom:8px;">
+            Tell Us About Your Challenge
+          </h2>
+          <span class="divider"></span>
+          <p style="margin-bottom:36px; font-size:0.92rem;">
+            The more context you can share, the more useful our initial response will be.
+            All inquiries are treated with strict confidentiality.
+          </p>
+
+          <form class="contact-form" novalidate>
+            <div class="contact-form__row">
+              <div class="contact-form__group">
+                <label for="name">Full Name <span style="color:var(--color-gold);">*</span></label>
+                <input type="text" id="name" name="name" placeholder="e.g. Sarah Mitchell" required />
+              </div>
+              <div class="contact-form__group">
+                <label for="company">Company <span style="color:var(--color-gold);">*</span></label>
+                <input type="text" id="company" name="company" placeholder="e.g. Meridian Corp" required />
+              </div>
+            </div>
+
+            <div class="contact-form__row">
+              <div class="contact-form__group">
+                <label for="title">Your Title</label>
+                <input type="text" id="title" name="title" placeholder="e.g. Chief Operating Officer" />
+              </div>
+              <div class="contact-form__group">
+                <label for="email">Business Email <span style="color:var(--color-gold);">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="contact-form__row">
+              <div class="contact-form__group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (212) 555-0100" />
+              </div>
+              <div class="contact-form__group">
+                <label for="service">Service Interest</label>
+                <select id="service" name="service">
+                  <option value="" disabled selected>Select a practice area</option>
+                  <option value="market-entry">Market Entry Strategy</option>
+                  <option value="operational-excellence">Operational Excellence</option>
+                  <option value="digital-transformation">Digital Transformation</option>
+                  <option value="ma-advisory">M&amp;A Advisory</option>
+                  <option value="general">General / Not Sure Yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="contact-form__group">
+              <label for="brief">Project Brief <span style="color:var(--color-gold);">*</span></label>
+              <textarea id="brief" name="brief" rows="6" placeholder="Please describe your challenge, objectives, and any relevant context about your organization. The more specific you can be, the more targeted our response will be." required></textarea>
+            </div>
+
+            <div class="contact-form__group" style="display:flex; align-items:flex-start; gap:12px; margin-top:4px;">
+              <input type="checkbox" id="consent" name="consent" style="width:auto; margin-top:3px;" />
+              <label for="consent" style="font-size:0.75rem; text-transform:none; letter-spacing:0; font-weight:400; color:var(--color-charcoal-light); cursor:pointer;">
+                I agree that Apex Strategy Group may contact me in response to this inquiry.
+                We respect your privacy and will never share your information with third parties.
+              </label>
+            </div>
+
+            <div class="contact-form__submit">
+              <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; font-size:0.85rem; padding:16px;">
+                Send Inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+
+
+        <!-- ── Right: Office Info ── -->
+        <div class="contact-sidebar reveal reveal-delay-1">
+
+          <div class="contact-guarantee">
+            <p>Response guaranteed within 24 business hours. All inquiries reviewed by a partner-level team member.</p>
+          </div>
+
+          <div class="contact-sidebar__offices">
+            <h3>Our Offices</h3>
+
+            <div class="contact-office">
+              <p class="contact-office__city">New York <span style="font-family:var(--font-sans); font-size:0.65rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-gold); margin-left:6px;">HQ</span></p>
+              <p class="contact-office__info">
+                1221 Avenue of the Americas<br>
+                New York, NY 10020<br>
+                United States
+              </p>
+              <p class="contact-office__phone">+1 (212) 555-0190</p>
+            </div>
+
+            <div class="contact-office">
+              <p class="contact-office__city">Chicago</p>
+              <p class="contact-office__info">
+                311 S. Wacker Drive, Suite 4400<br>
+                Chicago, IL 60606<br>
+                United States
+              </p>
+              <p class="contact-office__phone">+1 (312) 555-0144</p>
+            </div>
+
+            <div class="contact-office">
+              <p class="contact-office__city">San Francisco</p>
+              <p class="contact-office__info">
+                101 California Street, Suite 2700<br>
+                San Francisco, CA 94111<br>
+                United States
+              </p>
+              <p class="contact-office__phone">+1 (415) 555-0172</p>
+            </div>
+
+            <div class="contact-office">
+              <p class="contact-office__city">London</p>
+              <p class="contact-office__info">
+                1 Canada Square, Canary Wharf<br>
+                London E14 5AB<br>
+                United Kingdom
+              </p>
+              <p class="contact-office__phone">+44 20 7946 0190</p>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <p class="contact-map-label">Global offices map placeholder</p>
+          </div>
+
+          <div style="margin-top:28px; padding:20px; background:var(--color-offwhite-dark); border-radius:4px; border:1px solid var(--color-border);">
+            <p style="font-family:var(--font-sans); font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-charcoal-light); margin-bottom:8px;">General Inquiries</p>
+            <p style="font-size:0.85rem; color:var(--color-charcoal-light);">inquiry@apexstrategy.com</p>
+            <p style="font-family:var(--font-sans); font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-charcoal-light); margin-top:16px; margin-bottom:8px;">Careers</p>
+            <p style="font-size:0.85rem; color:var(--color-charcoal-light);">talent@apexstrategy.com</p>
+            <p style="font-family:var(--font-sans); font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-charcoal-light); margin-top:16px; margin-bottom:8px;">Media</p>
+            <p style="font-size:0.85rem; color:var(--color-charcoal-light);">press@apexstrategy.com</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       WHAT TO EXPECT
+  ══════════════════════════════════════════════════════ -->
+  <section style="background:var(--color-offwhite-dark); padding:var(--section-pad-sm) 0; border-top:1px solid var(--color-border);">
+    <div class="container">
+      <header class="reveal" style="text-align:center; margin-bottom:56px;">
+        <span class="section-label">Our Process</span>
+        <h2 style="font-size:clamp(1.5rem, 2.5vw, 2rem);">What Happens After You Reach Out</h2>
+        <span class="divider divider--center"></span>
+      </header>
+
+      <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:28px;" class="what-to-expect-grid">
+        <div style="text-align:center; padding:32px 24px;" class="reveal">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--color-forest); display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-family:var(--font-serif); font-size:1.2rem; font-weight:700; color:var(--color-gold);">1</div>
+          <h3 style="font-size:1rem; margin-bottom:10px;">Same-Day Acknowledgment</h3>
+          <p style="font-size:0.86rem; line-height:1.75;">
+            You'll receive a confirmation within hours, so you know your inquiry is in the right hands.
+          </p>
+        </div>
+        <div style="text-align:center; padding:32px 24px;" class="reveal reveal-delay-1">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--color-forest); display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-family:var(--font-serif); font-size:1.2rem; font-weight:700; color:var(--color-gold);">2</div>
+          <h3 style="font-size:1rem; margin-bottom:10px;">Partner Review</h3>
+          <p style="font-size:0.86rem; line-height:1.75;">
+            A partner with relevant industry or functional expertise reviews your brief and prepares a substantive response.
+          </p>
+        </div>
+        <div style="text-align:center; padding:32px 24px;" class="reveal reveal-delay-2">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--color-forest); display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-family:var(--font-serif); font-size:1.2rem; font-weight:700; color:var(--color-gold);">3</div>
+          <h3 style="font-size:1rem; margin-bottom:10px;">Initial Conversation</h3>
+          <p style="font-size:0.86rem; line-height:1.75;">
+            We schedule a 30-minute exploratory call to understand your challenge and share how we've approached similar problems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="footer__logo-accent">Apex</span> Strategy Group
+          </a>
+          <p class="footer__tagline">Management Consulting &amp; Business Strategy</p>
+          <p class="footer__desc">
+            Partnering with mid-market and enterprise leaders since 2010 to solve complex
+            strategic challenges and build organizations that outperform.
+          </p>
+        </div>
+        <div>
+          <p class="footer__col-title">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Home</a></li>
+            <li><a href="services.html" class="footer__link">Services</a></li>
+            <li><a href="case-studies.html" class="footer__link">Case Studies</a></li>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Services</p>
+          <ul class="footer__links">
+            <li><a href="services.html#market-entry" class="footer__link">Market Entry Strategy</a></li>
+            <li><a href="services.html#operational-excellence" class="footer__link">Operational Excellence</a></li>
+            <li><a href="services.html#digital-transformation" class="footer__link">Digital Transformation</a></li>
+            <li><a href="services.html#ma-advisory" class="footer__link">M&amp;A Advisory</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Contact</p>
+          <div class="footer__contact-item">
+            <strong>New York (HQ)</strong>
+            1221 Avenue of the Americas<br>New York, NY 10020
+          </div>
+          <div class="footer__contact-item">
+            <strong>Email</strong>
+            inquiry@apexstrategy.com
+          </div>
+          <div class="footer__contact-item">
+            <strong>Phone</strong>
+            +1 (212) 555-0190
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Apex Strategy Group LLC. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">Privacy Policy</a>
+          <a href="#" class="footer__bottom-link">Terms of Use</a>
+          <a href="#" class="footer__bottom-link">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <style>
+    @media (max-width: 640px) {
+      .what-to-expect-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+</body>
+</html>
